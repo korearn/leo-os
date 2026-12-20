@@ -66,3 +66,14 @@
     });
   });
 })();
+
+// Si llegas con un disco en la dirección (musica.html#cd-loveless, desde el muro de discos de la portada),
+// ese CD se abre solo, igual que cuando lo llamas desde el cartel.
+(function () {
+  if (location.hash.indexOf('#cd-') !== 0) return;
+  var cd = document.getElementById(location.hash.slice(1));
+  if (!cd || !cd.classList.contains('cd')) return;
+  cd.scrollIntoView({ block: 'center' });
+  if (!cd.classList.contains('cd--abierto')) cd.click();
+  cd.classList.add('cd--llamada');
+})();

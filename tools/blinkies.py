@@ -37,6 +37,9 @@ BLINKIES = [
     ("modo-noche", "MODO NOCHE: ON", ("#0b0920", "#120f2e"), "#ffc20e", ("#ffc20e", "#fff3a0"), "brillos"),
     ("insert-coin", "INSERT COIN", ("#000000", "#1a0000"), "#e2231a", ("#ff3b2f", "#000000"), "parpadeo"),
     ("explora", "?Y SI EXPLORAS?", ("#000000", "#0b0920"), "#ffc20e", ("#ffc20e", "#e8f4ff"), "parpadeo"),
+    # Bienvenida en inglés (ventana "Hi! / ¡Hola!" de la portada): sustituyen al párrafo
+    ("hi-spanish", "MOSTLY IN SPANISH", ("#ffc20e", "#e0a000"), "#120f2e", ("#120f2e", "#7a1a16"), "parpadeo"),
+    ("hi-click", "* CLICK AROUND *", ("#1a1645", "#0b0920"), "#ffc20e", ("#ffc20e", "#e8f4ff"), "brillos"),
 
     # ---- Intereses (ventana "Intereses" de la portada). Solo texto: nada de logos ni personajes.
     ("i-majoras-mask", "MAJORA'S MASK", ("#3b1d5e", "#1a0b2e"), "#ffc20e", ("#ffc20e", "#ff6f91"), "parpadeo", "reloj"),

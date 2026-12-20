@@ -1,4 +1,4 @@
-// La tele de Anime: zapping entre los favoritos (las cintas VHS de "Mis favoritos").
+// La tele de Anime: zapping entre los favoritos (las cintas VHS de "Favoritos").
 // Botones de canal ▲ ▼ con estática entre canal y canal; también se puede "meter" una cinta haciéndole clic.
 // Sin JavaScript, la tele muestra lo que haya generado anime_sync.py entre los marcadores anime:tv.
 (function () {
@@ -48,7 +48,7 @@
     actual = (i + canales.length) % canales.length;
     var c = canales[actual];
     function pintar() {
-      if (osd) osd.textContent = 'Mis favoritos · ' + (actual + 1) + '/' + canales.length;
+      if (osd) osd.textContent = 'Favoritos · ' + (actual + 1) + '/' + canales.length;
       canal.querySelector('.tv__num').textContent = 'CH ' + dos(actual + 1);
       canal.querySelector('.tv__titulo').textContent = c.nombre;
       canal.querySelector('.tv__anio').textContent = c.anio;

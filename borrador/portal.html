@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<!--
+  LeOS v3 "Portal" — BORRADOR. No se sube a Neocities todavía.
+  Vive en borrador/ para no tocar index.html. Usa las imágenes reales de ../img/.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LeOS :: juegos, música, leyendas y rincones de internet</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="stylesheet" href="portal.css">
+<script src="portal.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<p class="aviso-borrador"><b>BORRADOR · LeOS N.º 3 "Portal" · <a href="../index.html">ver la portada actual</a></b></p>
+
+<div class="sitio">
+
+  <!-- ============ Cabecera ============ -->
+  <header class="cab" id="cab" data-cabeceras="ffx nms hk outer">
+    <a class="cab__logo" href="portal.html"><img src="../img/3d/logo.gif" alt="LeOS" width="124" height="50"></a>
+    <div class="cab__texto">
+      <p class="cab__lema" lang="en" title="The Legend of Zelda (NES, 1986)">It's a secret to everybody.</p>
+      <p class="cab__temas">juegos · música · anime · cine · leyendas · fotos</p>
+    </div>
+    <p class="cab__version" title="Edición del mes">N.º 3 · DIC 2026 <span class="jp" lang="ja">第3号</span></p>
+    <p class="cab__amanecer" lang="en" title="The Legend of Zelda: Majora's Mask (N64, 2000)">Dawn of a New Day</p>
+    <p class="cab__credito" id="cab-credito">Foto: Final Fantasy X</p>
+  </header>
+
+  <!-- ============ Botonera ============ -->
+  <nav class="menu" aria-label="Secciones">
+    <ul>
+      <li><a href="portal.html" aria-current="page">Inicio<span lang="ja">ホーム</span></a></li>
+      <li><a href="../juegos.html">Juegos<span lang="ja">ゲーム</span></a></li>
+      <li><a href="../musica.html">Música<span lang="ja">音楽</span></a></li>
+      <li><a href="../anime.html">Anime<span lang="ja">アニメ</span></a></li>
+      <li><a href="../cine.html">Cine<span lang="ja">映画</span></a></li>
+      <li><a href="../leyendas.html">Leyendas<span lang="ja">都市伝説</span></a></li>
+      <li><a href="../galeria.html">Galería<span lang="ja">ギャラリー</span></a></li>
+      <li><a href="../contactos.html">Directorio<span lang="ja">リンク</span></a></li>
+      <li><a href="../libro.html">Libro<span lang="ja">掲示板</span></a></li>
+    </ul>
+    <form class="buscar" action="https://duckduckgo.com/" method="get" role="search">
+      <input type="hidden" name="sites" value="leo-os.neocities.org">
+      <label class="sr-only" for="q">Buscar en LeOS</label>
+      <input id="q" name="q" type="search" placeholder="Buscar en LeOS…">
+      <button type="submit">Ir</button>
+    </form>
+  </nav>
+
+  <!-- ============ Teletipo ============ -->
+  <div class="teletipo" role="status">
+    <span class="teletipo__label">En la consola</span>
+    <div class="teletipo__pista" aria-hidden="true">
+      <span>Star Wars Galactic Racer ✦ Kimetsu no Yaiba: Yuukaku-hen ✦ Dune ✦ One World Under Doom ✦ Yumeno Garden ✦ </span>
+      <span>Star Wars Galactic Racer ✦ Kimetsu no Yaiba: Yuukaku-hen ✦ Dune ✦ One World Under Doom ✦ Yumeno Garden ✦ </span>
+    </div>
+    <time class="teletipo__fecha js-fecha">lunes 30 de noviembre de 2026</time>
+  </div>
+
+  <div class="cols" id="contenido">
+
+    <!-- ============ Columna izquierda ============ -->
+    <aside class="col col--izq">
+
+      <section class="caja">
+        <h2 class="caja__t">Secciones <span class="jp" lang="ja">メニュー</span></h2>
+        <ul class="secciones">
+          <li><a href="../juegos.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="5" width="12" height="6" fill="#9aa6d6"/><rect x="1" y="6" width="1" height="5" fill="#9aa6d6"/><rect x="14" y="6" width="1" height="5" fill="#9aa6d6"/><rect x="1" y="11" width="3" height="2" fill="#9aa6d6"/><rect x="12" y="11" width="3" height="2" fill="#9aa6d6"/><rect x="4" y="7" width="1" height="3" fill="#0c111d"/><rect x="3" y="8" width="3" height="1" fill="#0c111d"/><rect x="11" y="7" width="1" height="1" fill="#e2231a"/><rect x="12" y="8" width="1" height="1" fill="#00a650"/><rect x="10" y="8" width="1" height="1" fill="#ffc20e"/><rect x="11" y="9" width="1" height="1" fill="#0062ae"/></svg>Juegos <em>10 recomendados</em></a></li>
+          <li><a href="../musica.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="6" y="2" width="8" height="2" fill="#5fe0ff"/><rect x="6" y="4" width="2" height="8" fill="#5fe0ff"/><rect x="12" y="4" width="2" height="6" fill="#5fe0ff"/><rect x="3" y="11" width="4" height="3" fill="#5fe0ff"/><rect x="9" y="9" width="4" height="3" fill="#5fe0ff"/></svg>Música <em>12 discos · 1 EP</em></a></li>
+          <li><a href="../anime.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="3" width="12" height="9" fill="#9aa6d6"/><rect x="3" y="4" width="8" height="7" fill="#0c111d"/><rect x="4" y="5" width="3" height="2" fill="#5fe0ff"/><rect x="12" y="5" width="1" height="1" fill="#e2231a"/><rect x="12" y="7" width="1" height="1" fill="#ffc20e"/><rect x="4" y="12" width="2" height="2" fill="#9aa6d6"/><rect x="10" y="12" width="2" height="2" fill="#9aa6d6"/></svg>Anime y manga <em>23 vistos</em></a></li>
+          <li><a href="../cine.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="3" width="5" height="10" fill="#7b5cff"/><rect x="9" y="3" width="5" height="10" fill="#7b5cff"/><rect x="7" y="4" width="2" height="9" fill="#2a2463"/><rect x="3" y="5" width="3" height="1" fill="#e8f4ff"/><rect x="3" y="7" width="3" height="1" fill="#e8f4ff"/><rect x="10" y="5" width="3" height="1" fill="#e8f4ff"/><rect x="10" y="7" width="2" height="1" fill="#e8f4ff"/></svg>Cine, series y cómics</a></li>
+          <li><a href="../leyendas.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="4" y="2" width="8" height="2" fill="#e8f4ff"/><rect x="3" y="4" width="10" height="8" fill="#e8f4ff"/><rect x="3" y="12" width="2" height="2" fill="#e8f4ff"/><rect x="7" y="12" width="2" height="2" fill="#e8f4ff"/><rect x="11" y="12" width="2" height="2" fill="#e8f4ff"/><rect x="5" y="6" width="2" height="2" fill="#0c111d"/><rect x="9" y="6" width="2" height="2" fill="#0c111d"/></svg>Leyendas <em>4 hilos</em></a></li>
+          <li><a href="../galeria.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="1" y="4" width="14" height="10" fill="#9aa6d6"/><rect x="4" y="2" width="5" height="2" fill="#9aa6d6"/><rect x="5" y="6" width="6" height="6" fill="#0c111d"/><rect x="6" y="7" width="4" height="4" fill="#5fe0ff"/><rect x="7" y="8" width="1" height="1" fill="#e8f4ff"/><rect x="12" y="5" width="2" height="1" fill="#e2231a"/></svg>Galería <em>14 capturas</em></a></li>
+          <li><a href="#descargas"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="2" y="2" width="12" height="12" fill="#0062ae"/><rect x="4" y="2" width="7" height="4" fill="#e8f4ff"/><rect x="9" y="3" width="1" height="2" fill="#0062ae"/><rect x="4" y="9" width="8" height="5" fill="#e8f4ff"/><rect x="5" y="10" width="6" height="1" fill="#9aa6d6"/><rect x="5" y="12" width="4" height="1" fill="#9aa6d6"/></svg>Descargas <span class="nuevo">NUEVO</span></a></li>
+          <li><a href="../diario.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="3" y="1" width="10" height="14" fill="#ffc20e"/><rect x="4" y="2" width="8" height="12" fill="#fff3c4"/><rect x="5" y="4" width="6" height="1" fill="#7f8cab"/><rect x="5" y="6" width="6" height="1" fill="#7f8cab"/><rect x="5" y="8" width="4" height="1" fill="#7f8cab"/><rect x="3" y="1" width="1" height="14" fill="#c98f00"/></svg>Diario <em>Entry #1</em></a></li>
+          <li><a href="../contactos.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="5" y="1" width="6" height="1" fill="#00a650"/><rect x="3" y="2" width="10" height="12" fill="#00a650"/><rect x="1" y="5" width="14" height="6" fill="#00a650"/><rect x="5" y="14" width="6" height="1" fill="#00a650"/><rect x="7" y="2" width="2" height="12" fill="#5fe0ff"/><rect x="2" y="7" width="12" height="2" fill="#5fe0ff"/></svg>Directorio <em>10 sitios</em></a></li>
+          <li><a href="../sobre-mi.html"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><rect x="5" y="1" width="6" height="6" fill="#e8f4ff"/><rect x="6" y="3" width="1" height="1" fill="#0c111d"/><rect x="9" y="3" width="1" height="1" fill="#0c111d"/><rect x="7" y="5" width="2" height="1" fill="#0c111d"/><rect x="3" y="9" width="10" height="6" fill="#00a650"/><rect x="2" y="10" width="1" height="5" fill="#00a650"/><rect x="13" y="10" width="1" height="5" fill="#00a650"/></svg>Sobre el sitio</a></li>
+          <!-- La ranura vacía de siempre: con las 8 estrellas, estrellas.js la convierte en enlace a fuera.html -->
+          <li class="secciones__vacia" title="Ranura vacía… ¿cuántas estrellas has visto?"><span>???</span></li>
+        </ul>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Bitácora <span class="jp" lang="ja">カウンター</span></h2>
+        <div class="caja__c caja__c--centro">
+          <p class="odometro" aria-label="Visitas al sitio: 1501"><span>0</span><span>0</span><span>1</span><span>5</span><span>0</span><span>1</span></p>
+          <p class="tenue">visitantes desde oct. 2026</p>
+          <p class="kiriban"><span class="jp" lang="ja">キリ番</span> próxima: <b class="js-kiriban">001600</b></p>
+        </div>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Enlázame <span class="jp" lang="ja">リンクフリー</span></h2>
+        <div class="caja__c caja__c--centro">
+          <img class="pix" src="../img/leos-88x31.png" alt="LeOS" width="88" height="31">
+          <details class="codigo"><summary>Código 88×31</summary>
+            <textarea rows="4" readonly aria-label="Código del botón">&lt;a href="https://leo-os.neocities.org"&gt;&lt;img src="https://leo-os.neocities.org/img/leos-88x31.png" alt="LeOS" width="88" height="31"&gt;&lt;/a&gt;</textarea>
+          </details>
+          <img class="pix" src="../img/leos-200x40.png" alt="LeOS" width="168" height="34">
+          <details class="codigo"><summary>Código 200×40</summary>
+            <textarea rows="4" readonly aria-label="Código del banner">&lt;a href="https://leo-os.neocities.org"&gt;&lt;img src="https://leo-os.neocities.org/img/leos-200x40.png" alt="LeOS" width="200" height="40"&gt;&lt;/a&gt;</textarea>
+          </details>
+        </div>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Webrings <span class="jp" lang="ja">ウェブリング</span></h2>
+        <div class="caja__c">
+          <p class="ring"><a href="https://ghostring.neocities.org/leo-os/previous" title="Anterior">◀</a><a href="https://ghostring.neocities.org/">Ghostring</a><a href="https://ghostring.neocities.org/leo-os/next" title="Siguiente">▶</a></p>
+          <p class="ring"><a href="#" title="Anterior">◀</a><a href="https://dsring.neocities.org/">DSring</a><a href="#" title="Siguiente">▶</a></p>
+        </div>
+      </section>
+
+    </aside>
+
+    <!-- ============ Centro ============ -->
+    <main class="col col--centro">
+
+      <!-- Destacado: pestañas con radios + CSS (sin JS) -->
+      <section class="caja destacado" aria-labelledby="dest-t">
+        <h2 class="caja__t" id="dest-t">Destacado <span class="jp" lang="ja">ピックアップ</span></h2>
+        <div class="dest">
+          <input class="sr-only" type="radio" name="dest" id="d1" checked>
+          <input class="sr-only" type="radio" name="dest" id="d2">
+          <input class="sr-only" type="radio" name="dest" id="d3">
+          <input class="sr-only" type="radio" name="dest" id="d4">
+          <div class="dest__pantalla">
+            <article class="dest__item dest__item--1">
+              <img src="../img/shots/outer-wilds.webp" alt="Outer Wilds: interior de la nave" width="540" height="230">
+              <div class="dest__pie">
+                <p class="tag tag--juegos">Juego del mes</p>
+                <h3><a href="../juegos.html">Outer Wilds</a></h3>
+                <p>Un sistema solar de bolsillo para explorar solo por curiosidad. Entra sin leer nada: descubrirlo es todo el juego.</p>
+              </div>
+            </article>
+            <article class="dest__item dest__item--2">
+              <img class="dest__disco" src="../img/covers/loveless.png" alt="Portada pixelada de Loveless" width="200" height="200">
+              <div class="dest__pie dest__pie--lado">
+                <p class="tag tag--musica">Disco de la semana</p>
+                <h3><a href="../musica.html#cd-loveless">Loveless</a></h3>
+                <p class="tenue">My Bloody Valentine · 1991 · Shoegaze</p>
+                <p>Abre el estuche en la sección de Música para leer el inserto.</p>
+              </div>
+            </article>
+            <article class="dest__item dest__item--3">
+              <img src="../img/shots/hollow-night.webp" alt="Hollow Knight: banca en una ciudad subterránea" width="540" height="230">
+              <div class="dest__pie">
+                <p class="tag tag--leyendas">Del archivo de leyendas</p>
+                <h3><a href="../leyendas.html">El cartucho que decía BEN</a></h3>
+                <p>Jadusable la publicó en 2010 como una serie de posts: una N64 de segunda mano y un Majora's Mask sin etiqueta. Resumida en el foro, sin spoilers en el título.</p>
+              </div>
+            </article>
+            <article class="dest__item dest__item--4">
+              <img src="../img/shots/nms-saturn.webp" alt="No Man's Sky: anillos de un planeta" width="540" height="230">
+              <div class="dest__pie">
+                <p class="tag tag--galeria">Foto de la semana</p>
+                <h3><a href="../galeria.html">No Man's Sky</a></h3>
+                <p>Capturas tomadas dentro de los juegos, sin retoque. Hay 14 en la galería.</p>
+              </div>
+            </article>
+          </div>
+          <div class="dest__tabs" role="tablist">
+            <label for="d1">Juego</label>
+            <label for="d2">Disco</label>
+            <label for="d3">Leyenda</label>
+            <label for="d4">Foto</label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Noticias: lo que antes eran "Actualizaciones" + Diario, con formato de newsbox -->
+      <section class="caja" aria-labelledby="not-t">
+        <h2 class="caja__t" id="not-t">Noticias <span class="jp" lang="ja">更新履歴</span></h2>
+
+        <article class="nota">
+          <header class="nota__cab">
+            <p class="tag tag--sitio">Sitio</p>
+            <h3>LeOS v3: de consola a portal</h3>
+            <p class="nota__meta"><time datetime="2026-11-30">30.11.2026</time> · por Leo</p>
+          </header>
+          <div class="nota__c">
+            <p>La portada deja de ser una consola y se vuelve un punto de partida: secciones con contenido, algo destacado cada semana y una lista de lo último que entra. La 3DS no se va; se muda.</p>
+          </div>
+          <footer class="nota__pie"><a href="../libro.html">Comentar en el libro</a> · <a href="../diario.html">Leer más</a></footer>
+        </article>
+
+        <article class="nota">
+          <header class="nota__cab">
+            <p class="tag tag--sitio">Sitio</p>
+            <h3>Menos letreros, más por descubrir</h3>
+            <p class="nota__meta"><time datetime="2026-11-15">15.11.2026</time> · por Leo</p>
+          </header>
+          <div class="nota__c">
+            <p>Cada sección estrena cabecera hecha con capturas pixeladas.</p>
+          </div>
+        </article>
+
+        <article class="nota">
+          <header class="nota__cab">
+            <p class="tag tag--diario">Diario</p>
+            <h3>Entry #1 · Rediseño Y2K</h3>
+            <p class="nota__meta"><time datetime="2026-11-04">04.11.2026</time> · por Leo</p>
+          </header>
+          <div class="nota__c">
+            <p>La tele de Anime hace zapping, los CDs de Música se abren y hay estrellas escondidas por todo el sitio.</p>
+          </div>
+          <footer class="nota__pie"><a href="../diario.html#entry-1">Leer la entrada</a></footer>
+        </article>
+
+        <p class="caja__mas"><a href="../diario.html">Noticias anteriores »</a></p>
+      </section>
+
+      <!-- Lo último agregado: tabla de cambios por sección -->
+      <section class="caja" aria-labelledby="ult-t">
+        <h2 class="caja__t" id="ult-t">Lo último agregado <span class="jp" lang="ja">新着</span></h2>
+        <table class="ultimo">
+          <thead><tr><th scope="col">Fecha</th><th scope="col">Sección</th><th scope="col">Qué</th></tr></thead>
+          <tbody>
+            <tr><td>30.11</td><td><span class="tag tag--juegos">Juegos</span></td><td><a href="../juegos.html">Star Wars Galactic Racer</a> entra a Jugando ahora</td></tr>
+            <tr><td>30.11</td><td><span class="tag tag--anime">Anime</span></td><td><a href="../anime.html">Kimetsu no Yaiba: Yuukaku-hen</a>, episodio 1 de 11</td></tr>
+            <tr><td>15.11</td><td><span class="tag tag--galeria">Galería</span></td><td>Cabeceras nuevas en todas las secciones</td></tr>
+            <tr><td>04.11</td><td><span class="tag tag--leyendas">Leyendas</span></td><td><a href="../leyendas.html">4 hilos</a>: BEN, el Rey Unown, los episodios perdidos y Mario 64</td></tr>
+            <tr><td>04.11</td><td><span class="tag tag--musica">Música</span></td><td>Cartel de bandas y filtro por género</td></tr>
+            <tr><td>04.11</td><td><span class="tag tag--sitio">Directorio</span></td><td><a href="../contactos.html">10 sitios</a> que vale la pena visitar</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="par">
+        <section class="caja" aria-labelledby="ley-t">
+          <h2 class="caja__t" id="ley-t">Desde el foro <span class="jp" lang="ja">掲示板</span></h2>
+          <ul class="hilos">
+            <li><a href="../leyendas.html">El cartucho que decía BEN</a><span>3 resp. · 1,999 vistas</span></li>
+            <li><a href="../leyendas.html">El Rey Unown (Pokémon Plata)</a><span>4 resp. · 2,251 vistas</span></li>
+            <li><a href="../leyendas.html">Los episodios perdidos…</a><span>3 resp. · 3,108 vistas</span></li>
+            <li><a href="../leyendas.html">Cada copia de Mario 64 es distinta</a><span>2 resp. · 1,064 vistas</span></li>
+          </ul>
+        </section>
+        <section class="caja" aria-labelledby="gal-t">
+          <h2 class="caja__t" id="gal-t">Galería <span class="jp" lang="ja">写真</span></h2>
+          <ul class="miniaturas">
+            <li><a href="../galeria.html"><img src="../img/shots/ffx-mini.webp" alt="Final Fantasy X" width="120" height="68" loading="lazy"></a></li>
+            <li><a href="../galeria.html"><img src="../img/shots/cyber2077-cars-mini.webp" alt="Cyberpunk 2077" width="120" height="68" loading="lazy"></a></li>
+            <li><a href="../galeria.html"><img src="../img/shots/nitw-mini.webp" alt="Night in the Woods" width="120" height="68" loading="lazy"></a></li>
+            <li><a href="../galeria.html"><img src="../img/shots/sekiro-mini.webp" alt="Sekiro" width="120" height="68" loading="lazy"></a></li>
+          </ul>
+          <p class="caja__mas"><a href="../galeria.html">Ver las 14 »</a></p>
+        </section>
+      </div>
+
+      <!-- Descargas: lo que alguien puede llevarse del sitio -->
+      <section class="caja" id="descargas" aria-labelledby="desc-t">
+        <h2 class="caja__t" id="desc-t">Descargas <span class="jp" lang="ja">ダウンロード</span></h2>
+        <table class="descargas">
+          <tbody>
+            <tr><td><img src="../img/shots/ffx-mini.webp" alt="" width="64" height="36"></td><td><b>Fondos de pantalla</b><span class="tenue">Capturas de la galería a 1600×900</span></td><td class="descargas__n">Próximamente</td></tr>
+            <tr><td><img class="pix" src="../img/leos-88x31.png" alt="" width="64" height="23"></td><td><b>Botones y blinkies</b><span class="tenue">Los que hice yo; llévatelos con crédito</span></td><td class="descargas__n">Próximamente</td></tr>
+            <tr><td><img class="pix" src="../img/covers/glass-ecosystem.png" alt="" width="36" height="36"></td><td><b>Glass Ecosystem</b><span class="tenue">EP de Aero Memory · 4 pistas</span></td><td class="descargas__n"><a href="../musica.html">Escuchar</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <!-- ============ Columna derecha ============ -->
+    <aside class="col col--der">
+
+      <section class="caja">
+        <h2 class="caja__t">Bienvenido <span class="jp" lang="ja">ようこそ</span></h2>
+        <div class="caja__c">
+          <p>Juegos, discos, leyendas de internet y fotos tomadas dentro de los videojuegos. Se actualiza cuando hay algo que vale la pena.</p>
+          <p class="tenue" lang="en">Mostly in Spanish. Click around: every page has a secret.</p>
+        </div>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Pregunta <span class="jp" lang="ja">アンケート</span></h2>
+        <form class="encuesta" action="../libro.html" method="get">
+          <p class="encuesta__p">¿Cuál fue tu primera consola?</p>
+          <label><input type="radio" name="consola" value="nes"> NES / SNES</label>
+          <label><input type="radio" name="consola" value="gb"> Game Boy</label>
+          <label><input type="radio" name="consola" value="n64"> Nintendo 64</label>
+          <label><input type="radio" name="consola" value="ps"> PlayStation</label>
+          <label><input type="radio" name="consola" value="otra"> Otra</label>
+          <button type="submit">Contestar en el libro</button>
+        </form>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Sonando <span class="jp" lang="ja">再生中</span></h2>
+        <div class="caja__c sonando">
+          <img class="pix" src="../img/covers/yumeno-garden.png" alt="Portada pixelada de Yumeno Garden" width="64" height="64">
+          <p><b>Yumeno Garden</b><br><span class="tenue">Last Dinosaurs · 2018</span></p>
+          <div class="ecualizador" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Libro de visitas <span class="jp" lang="ja">掲示板</span></h2>
+        <div class="caja__c caja__c--centro">
+          <a class="boton" href="../libro.html">✎ Firmar el libro</a>
+          <p><a href="../libro.html"><img src="../img/blinkies/otros/atabook.gif" alt="Atabook" width="88" height="31"></a></p>
+        </div>
+      </section>
+
+      <section class="caja">
+        <h2 class="caja__t">Afiliados <span class="jp" lang="ja">相互リンク</span></h2>
+        <div class="caja__c afiliados">
+          <a href="https://channelonion.neocities.org/home" title="Channel Onion">Channel Onion</a>
+          <a href="https://scorpichu.neocities.org/trialhome" title="Naomi's Wii Channel">Naomi's Wii Channel</a>
+          <a href="https://422.neocities.org/" title="sniper422">sniper422</a>
+          <span class="afiliados__vacio">¿Tu sitio aquí?</span>
+          <p class="caja__mas"><a href="../contactos.html">Todo el directorio »</a></p>
+        </div>
+      </section>
+
+    </aside>
+  </div>
+
+  <!-- ============ Pie ============ -->
+  <footer class="pie">
+    <div class="pie__botones">
+      <img src="../img/leos-88x31.png" alt="LeOS" width="88" height="31">
+      <img src="../img/blinkies/otros/3DS.jpg" alt="3DS" width="88" height="31">
+      <img src="../img/blinkies/otros/n64.jpg" alt="Nintendo 64" width="88" height="31">
+      <img src="../img/blinkies/otros/made-windows.gif" alt="Made with Windows" width="88" height="31">
+      <img src="../img/blinkies/otros/msn.gif" alt="Windows Live" width="88" height="31">
+      <img src="../img/blinkies/otros/steam.gif" alt="Steam" width="88" height="31">
+      <img src="../img/blinkies/otros/shareware.gif" alt="Shareware" width="88" height="31">
+      <img src="../img/blinkies/otros/aperture.jpg" alt="Aperture" width="88" height="31">
+      <img src="../img/blinkies/otros/cookie-free.png" alt="Cookie free" width="88" height="31">
+      <img src="../img/blinkies/otros/truth-now.gif" alt="The Truth Now" width="88" height="31">
+    </div>
+    <p>LeOS © 2026 · N.º 3, diciembre · Hecho a mano, sin frameworks · Mejor visto a 1024×768</p>
+    <p class="tenue">Los botones que no hice yo vienen de colecciones de la web vieja. Si alguno es tuyo, avísame en el libro. ⚠ Este sitio tiene GIFs que parpadean.</p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -4,8 +4,8 @@
 - Records.md: "Discos" (los ⭐ salen como estuches de CD). "Mi nota" solo vive en el vault.
 - Canon.md: solo avisos (obras del Registro sin ficha).
 - music.json, bloques "obi" y "generos_jp": la franja obi (帯) de cada CD ⭐, como los discos japoneses.
-- Records.md, columna Género: los géneros de los ⭐ forman "Lo que más escucho" (botones que iluminan discos y bandas).
-- Bands.md: "Favoritas" = el cartel de festival de "Mis bandas". El top de Spotify ("Top reciente" y
+- Records.md, columna Género: los géneros de los ⭐ forman "Géneros" (botones que iluminan discos y bandas).
+- Bands.md: "Favoritas" = el cartel de festival de "Bandas". El top de Spotify ("Top reciente" y
   "De siempre") ya no sale en la web; se queda en el vault como registro.
 
 Reescribe en musica.html lo que hay entre <!-- music:ahora/discos/bandas/generos:start/end -->.

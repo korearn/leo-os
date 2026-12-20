@@ -37,12 +37,15 @@
       </nav>
     </header>
 
-    <section class="window intro" aria-labelledby="m-title">
-      <h1 class="window__title" id="m-title">Música</h1>
-      <div class="window__body">
-        <p>Escucho de todo, pero principalmente: indie, britpop, shoegaze y rock alternativo. También hago música electrónica Frutiger Aero bajo el nombre de Aero Memory.</p>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera">
+      <img class="cabecera__foto" src="img/cabeceras/musica.png" alt="" width="440" height="56">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">ミュージック</p>
+        <h1 class="cabecera__titulo" id="m-title">Música</h1>
+        <p class="cabecera__lema">Indie, britpop, shoegaze y rock alternativo.</p>
       </div>
-    </section>
+    </header>
 
     <main class="layout">
       <div class="col-main">
@@ -157,6 +160,12 @@
                 <span class="cd__year">2015</span>
                 <span class="cd__note">Let it happen</span>
               </li>
+              <li class="cd" id="cd-that-s-the-spirit" data-artista="bring me the horizon" data-generos="alternative rock / metalcore" style="--cover:#0e7d6e;--cover2:#bff3ff">
+                <span class="cd__case" aria-hidden="true"></span>
+                <span class="cd__title">That&#x27;s the Spirit</span>
+                <span class="cd__artist">Bring Me the Horizon</span>
+                <span class="cd__year">2015</span>
+              </li>
               <li class="cd" id="cd-yumeno-garden" data-artista="last dinosaurs" data-generos="indie pop" style="--cover:#2f8f4e;--cover2:#c9e27a">
                 <span class="cd__case cd__case--art" aria-hidden="true"><img src="img/covers/yumeno-garden.png" alt="" width="32" height="32" loading="lazy"><span class="obi" lang="ja"><span class="obi__cd">CD</span><span class="obi__texto"><span class="obi__art">ラスト・ダイナソーズ</span><span class="obi__gen">インディー・ポップ</span></span></span></span>
                 <span class="cd__title">Yumeno Garden</span>
@@ -185,9 +194,8 @@
 
         <!-- Bandas -->
         <section class="window" aria-labelledby="b-title">
-          <h2 class="window__title" id="b-title">Mis bandas</h2>
+          <h2 class="window__title" id="b-title">Bandas</h2>
           <div class="window__body">
-            <p class="window__note">El festival que armaría si pudiera juntarlas a todas en una noche.</p>
             <!-- music:bandas:start -->
             <div class="cartel">
               <p class="cartel__presenta">LeOS presenta</p>
@@ -232,7 +240,7 @@
         </section>
 
         <section class="window" aria-labelledby="g-title">
-          <h2 class="window__title" id="g-title">Lo que más escucho</h2>
+          <h2 class="window__title" id="g-title">Géneros</h2>
           <div class="window__body">
             <ul class="chips chips--generos">
               <!-- music:generos:start -->
@@ -240,6 +248,7 @@
               <li><button type="button" class="chip" data-genero="electrónica" aria-pressed="false">Electrónica <span class="chip__n">2</span></button></li>
               <li><button type="button" class="chip" data-genero="lo-fi" aria-pressed="false">Lo-fi <span class="chip__n">2</span></button></li>
               <li><button type="button" class="chip" data-genero="psicodelia" aria-pressed="false">Psicodelia <span class="chip__n">2</span></button></li>
+              <li><button type="button" class="chip" data-genero="alternative rock / metalcore" aria-pressed="false">Alternative Rock / Metalcore <span class="chip__n">1</span></button></li>
               <li><button type="button" class="chip" data-genero="indie pop" aria-pressed="false">Indie pop <span class="chip__n">1</span></button></li>
               <li><button type="button" class="chip" data-genero="j-rock" aria-pressed="false">J-rock <span class="chip__n">1</span></button></li>
               <li><button type="button" class="chip" data-genero="pop alternativo" aria-pressed="false">Pop alternativo <span class="chip__n">1</span></button></li>
@@ -248,7 +257,6 @@
               <li><button type="button" class="chip" data-genero="shoegaze" aria-pressed="false">Shoegaze <span class="chip__n">1</span></button></li>
               <!-- music:generos:end -->
             </ul>
-            <p class="window__note">Salen de mis discos favoritos. Haz clic en uno para ver qué discos y bandas lo tienen.</p>
           </div>
         </section>
 

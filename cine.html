@@ -37,12 +37,15 @@
       </nav>
     </header>
 
-    <section class="window intro" aria-labelledby="c-title">
-      <h1 class="window__title" id="c-title">Cine, series y cómics</h1>
-      <div class="window__body">
-        <p>Sci-fi, retro-futurismo y superhéroes principalmente.</p>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera cabecera--der">
+      <img class="cabecera__foto" src="img/cabeceras/cine.png" alt="" width="440" height="56">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">映画・ドラマ・コミック</p>
+        <h1 class="cabecera__titulo" id="c-title">Cine, series y cómics</h1>
+        <p class="cabecera__lema">Sci-fi, retro-futurismo y superhéroes.</p>
       </div>
-    </section>
+    </header>
 
     <main class="layout">
       <div class="col-main">
@@ -102,18 +105,6 @@
                 </div>
                 <div class="ticket__stub"><span class="ticket__year">1985</span></div>
               </li>
-              <li class="ticket" style="--ink:#d6802f">
-                <div class="ticket__main">
-                  <span class="ticket__admit">Admite uno</span>
-                  <span class="ticket__title">Men in Black</span>
-                  <span class="ticket__note">Aliens, trajes negros y estética noventera</span>
-                  <div class="ticket__back">
-                    <span class="ticket__meta">Dirige Barry Sonnenfeld · Ciencia ficción, comedia, acción</span>
-                    <span class="ticket__sinopsis">Un policía de Nueva York entra a una agencia secreta que vigila a los extraterrestres que viven en la Tierra.</span>
-                  </div>
-                </div>
-                <div class="ticket__stub"><span class="ticket__year">1997</span></div>
-              </li>
               <li class="ticket" style="--ink:#0e7d6e">
                 <div class="ticket__main">
                   <span class="ticket__admit">Admite uno</span>
@@ -125,6 +116,18 @@
                   </div>
                 </div>
                 <div class="ticket__stub"><span class="ticket__year">2017</span></div>
+              </li>
+              <li class="ticket" style="--ink:#c8302a">
+                <div class="ticket__main">
+                  <span class="ticket__admit">Admite uno</span>
+                  <span class="ticket__title">Dune: Part Three</span>
+                  <span class="ticket__note">Brutalismo, naves y geometría pulida</span>
+                  <div class="ticket__back">
+                    <span class="ticket__meta">Dirige Denis Villeneuve · Ciencia ficción, space opera</span>
+                    <span class="ticket__sinopsis">Años después de tomar el poder, Paul Atreides gobierna el Imperio y tiene que enfrentar las consecuencias de lo que desató. Basada en *Dune Messiah*.</span>
+                  </div>
+                </div>
+                <div class="ticket__stub"><span class="ticket__year">2026</span></div>
               </li>
               <!-- cine:boletos:end -->
             </ul>
@@ -182,10 +185,9 @@
         <section class="window" aria-labelledby="l-title">
           <h2 class="window__title" id="l-title">El archivo</h2>
           <div class="window__body">
-            <p class="window__note">Todo lo que he visto y leído, plegado. Lo que más me marcó está en la taquilla, la guía y la caja.</p>
             <!-- cine:lista:start -->
             <details class="gamelist">
-              <summary>Películas <span class="gamelist__count">15</span></summary>
+              <summary>Películas <span class="gamelist__count">19</span></summary>
               <ul class="gamelist__items">
                 <li><span class="gl__year">1942</span> <span class="gl__name">Casablanca</span> <span></span></li>
                 <li><span class="gl__year">1954</span> <span class="gl__name">Godzilla</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
@@ -194,14 +196,18 @@
                 <li><span class="gl__year">1977</span> <span class="gl__name">Star Wars</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
                 <li><span class="gl__year">1979</span> <span class="gl__name">Alien</span> <span></span></li>
                 <li><span class="gl__year">1985</span> <span class="gl__name">Back to the Future</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
-                <li><span class="gl__year">1997</span> <span class="gl__name">Men in Black</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
+                <li><span class="gl__year">1997</span> <span class="gl__name">Men in Black</span> <span></span></li>
                 <li><span class="gl__year">2005</span> <span class="gl__name">Constantine</span> <span></span></li>
                 <li><span class="gl__year">2010</span> <span class="gl__name">Solanin</span> <span></span></li>
                 <li><span class="gl__year">2014</span> <span class="gl__name">Guardians of the Galaxy</span> <span></span></li>
                 <li><span class="gl__year">2017</span> <span class="gl__name">Blade Runner 2049</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
                 <li><span class="gl__year">2020</span> <span class="gl__name">Sonic the Hedgehog</span> <span></span></li>
+                <li><span class="gl__year">2021</span> <span class="gl__name">Dune: Part One</span> <span></span></li>
+                <li><span class="gl__year">2024</span> <span class="gl__name">Dune: Part Two</span> <span></span></li>
                 <li><span class="gl__year">2025</span> <span class="gl__name">F1</span> <span></span></li>
                 <li><span class="gl__year">2025</span> <span class="gl__name">Frankenstein</span> <span></span></li>
+                <li><span class="gl__year">2026</span> <span class="gl__name">Avengers: Doomsday</span> <span></span></li>
+                <li><span class="gl__year">2026</span> <span class="gl__name">Dune: Part Three</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
               </ul>
             </details>
             <details class="gamelist">
@@ -218,7 +224,7 @@
               </ul>
             </details>
             <details class="gamelist">
-              <summary>Cómics <span class="gamelist__count">11</span></summary>
+              <summary>Cómics <span class="gamelist__count">12</span></summary>
               <ul class="gamelist__items">
                 <li><span class="gl__year">1985</span> <span class="gl__name">The Flash: Crisis on Infinite Earths</span> <span></span></li>
                 <li><span class="gl__year">2004</span> <span class="gl__name">Scott Pilgrim</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
@@ -231,6 +237,7 @@
                 <li><span class="gl__year">2016</span> <span class="gl__name">The Flash (Rebirth)</span> <span></span></li>
                 <li><span class="gl__year">2017</span> <span class="gl__name">Batman: White Knight</span> <span></span> <span class="gl__fav" title="Favorito">⭐</span></li>
                 <li><span class="gl__year">2024</span> <span class="gl__name">The Ultimates</span> <span></span></li>
+                <li><span class="gl__year">2025</span> <span class="gl__name">One World Under Doom</span> <span></span></li>
               </ul>
             </details>
             <!-- cine:lista:end -->
@@ -244,8 +251,6 @@
           <div class="window__body">
             <dl class="favs">
               <!-- cine:cartelera:start -->
-              <dt>One World Under Doom</dt>
-              <dd>Cómic · <code class="mono" title="Número 4 de 9">#4/9</code></dd>
               <dt>Arrival</dt>
               <dd>Película, próxima función</dd>
               <!-- cine:cartelera:end -->

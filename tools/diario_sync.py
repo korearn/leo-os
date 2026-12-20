@@ -213,16 +213,20 @@ def html_archivo(entradas: list[dict]) -> str:
     return "\n".join(out) + "\n"
 
 
-def html_ultima(entradas: list[dict]) -> str:
+def html_ultima(entradas: list[dict], con_resumen: bool = False) -> str:
     if not entradas:
         return '<p class="window__note">Todavía no hay entradas.</p>'
     x = entradas[0]
     resumen = re.sub(r"<[^>]+>", "", x["cuerpo"]).strip()
     if len(resumen) > 140:
         resumen = resumen[:140].rsplit(" ", 1)[0] + "…"
-    return (f'<p class="ultima__fecha">{x["fecha"].strftime("%d/%m/%Y")}</p>'
-            f'<p class="ultima__titulo"><a href="diario.html#{x["id"]}">Entry #{x["n"]}</a> · {e(x["titulo"])}</p>'
-            f'<p class="window__note">{e(resumen)}</p>')
+    out = (f'<p class="ultima__fecha">{x["fecha"].strftime("%d/%m/%Y")}</p>'
+           f'<p class="ultima__titulo"><a href="diario.html#{x["id"]}">Entry #{x["n"]}</a> · {e(x["titulo"])}</p>')
+    # La portada solo anuncia la entrada; el texto se lee adentro.
+    # Para volver a mostrar el resumen: "resumen_portada": true en tools/diario.json
+    if con_resumen:
+        out += f'<p class="window__note">{e(resumen)}</p>'
+    return out
 
 
 def reemplazar(doc: str, nombre: str, nuevo: str) -> str:
@@ -256,7 +260,7 @@ def main() -> None:
     index = raiz / "index.html"
     if index.exists():
         d2 = index.read_text(encoding="utf-8")
-        nuevo = reemplazar(d2, "ultima", html_ultima(entradas))
+        nuevo = reemplazar(d2, "ultima", html_ultima(entradas, cfg.get("resumen_portada", False)))
         if nuevo != d2:
             index.write_text(nuevo, encoding="utf-8", newline="\n")
     print(f"\nListo: {diario.name} ({len(entradas)} entradas).")

@@ -35,10 +35,19 @@
       </nav>
     </header>
 
-    <main class="window" aria-labelledby="g-title">
-      <h1 class="window__title" id="g-title">Galería</h1>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera cabecera--der">
+      <img class="cabecera__foto" src="img/cabeceras/galeria.png" alt="" width="440" height="56">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">ギャラリー</p>
+        <h1 class="cabecera__titulo" id="g-title">Galería</h1>
+        <p class="cabecera__lema">Fotos tomadas dentro de los juegos.</p>
+      </div>
+    </header>
+
+    <main class="window" aria-labelledby="carrete-title">
+      <h2 class="window__title" id="carrete-title">Carrete</h2>
       <div class="window__body">
-        <p class="window__note">Fotos que tomo dentro de los juegos, recién reveladas. Toca una para abrirla en el visor.</p>
         <div class="gallery gallery--full">
           <figure class="shot">
             <a class="shot__frame" data-fecha="'26 10 13" href="img/shots/ffx.webp"><img src="img/shots/ffx-mini.webp" alt="Tidus en un muelle frente al mar turquesa" width="640" height="360" loading="lazy"></a>

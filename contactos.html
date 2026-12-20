@@ -35,12 +35,15 @@
       </nav>
     </header>
 
-    <section class="window intro" aria-labelledby="c-title">
-      <h1 class="window__title" id="c-title">Contactos</h1>
-      <div class="window__body">
-        <p>Sitios que me gustan, me inspiran o me sirven. Si tienes el tuyo, déjamelo en el libro de visitas y te agrego.</p>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera">
+      <img class="cabecera__foto" src="img/cabeceras/contactos.png" alt="" width="440" height="56">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">リンク</p>
+        <h1 class="cabecera__titulo" id="c-title">Contactos</h1>
+        <p class="cabecera__lema">Otros sitios que vale la pena visitar.</p>
       </div>
-    </section>
+    </header>
 
     <!-- La ventana de MSN: la pieza memorable de esta página -->
     <main class="msn" aria-labelledby="msn-title">
@@ -134,7 +137,7 @@
     <section class="window botones-amigos" aria-labelledby="ba-title">
       <h2 class="window__title" id="ba-title">Botones de amigos</h2>
       <div class="window__body">
-        <p class="window__note">Si me dejas tu sitio en el libro de visitas, tu botón va aquí. El mío está en la portada, en "Enlázame".</p>
+        <p class="window__note">¿Tienes sitio? Déjalo en el <a href="libro.html">libro de visitas</a> y tu botón va aquí.</p>
         <ul class="muro-botones">
           <li class="boton--vacio"><span>tu botón aquí</span></li>
           <li class="boton--vacio"><span>tu botón aquí</span></li>

@@ -37,12 +37,14 @@
       </nav>
     </header>
 
-    <section class="window intro" aria-labelledby="a-title">
-      <h1 class="window__title" id="a-title">Anime y manga</h1>
-      <div class="window__body">
-        <p>Historias y arte japonés.</p>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera cabecera--estatica">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">アニメ・マンガ</p>
+        <h1 class="cabecera__titulo" id="a-title">Anime y manga</h1>
+        <p class="cabecera__lema">Historias y arte japonés.</p>
       </div>
-    </section>
+    </header>
 
     <main class="layout">
       <div class="col-main">
@@ -55,12 +57,6 @@
               <!-- anime:tv:start -->
               <li class="tv__item">
                 <span class="tv__ch">CH 01</span>
-                <span class="tv__name">Kimetsu no Yaiba: Yuukaku-hen</span>
-                <span class="tv__ep" title="Ep. 1 de 11">EP 01/11</span>
-                <span class="tv__bar" role="img" aria-label="Ep. 1 de 11"><span style="--p: 9%"></span></span>
-              </li>
-              <li class="tv__item">
-                <span class="tv__ch">CH 02</span>
                 <span class="tv__name">Kuuchuu Buranko</span>
                 <span class="tv__ep" title="Ep. 6 de 11">EP 06/11</span>
                 <span class="tv__bar" role="img" aria-label="Ep. 6 de 11"><span style="--p: 55%"></span></span>
@@ -76,7 +72,7 @@
         </section>
 
         <section class="window" aria-labelledby="vhs-title">
-          <h2 class="window__title" id="vhs-title">Mis favoritos</h2>
+          <h2 class="window__title" id="vhs-title">Favoritos</h2>
           <div class="window__body">
             <ul class="vhs">
               <!-- anime:vhs:start -->
@@ -112,7 +108,6 @@
         <section class="window" aria-labelledby="al-title">
           <h2 class="window__title" id="al-title">El archivo</h2>
           <div class="window__body">
-            <p class="window__note">Todo lo que he visto y leído, plegado. Lo que más me marcó está arriba, en las cintas y en la repisa.</p>
             <!-- anime:lista:start -->
             <details class="gamelist">
               <summary>Vistos <span class="gamelist__count">23</span></summary>

@@ -2161,6 +2161,12 @@ body.foro::after { display: none; }
 .post__autor small { color: #777; }
 .post__cuerpo { padding: 8px 12px 10px; line-height: 1.55; }
 .post__cuerpo p { margin: 0 0 8px; }
+/* Post sin nombre al final del hilo de BEN (leyendas.html): el texto solo aparece al seleccionarlo */
+.post--sin-nombre { background: #f4f6fb; border-style: dashed; }
+.post--sin-nombre .post__fecha { color: #f4f6fb; }
+.post--sin-nombre .avatar { width: 32px; height: 32px; background: #e6e9f1; }
+.texto-oculto { color: #f4f6fb; user-select: text; }
+.post--sin-nombre ::selection { color: #fff; background: #8b0000; }
 .post__fecha { font-size: 10px; color: #888; border-bottom: 1px dotted #c9cfdd; padding-bottom: 4px; }
 .post__firma { margin-top: 10px !important; padding-top: 6px; border-top: 1px solid #dde2ee; font-size: 10px; color: #666; }
 .avatar { width: 48px; height: 48px; display: block; border: 1px solid #9aa3b8; background: #120f2e center / 36px no-repeat; image-rendering: pixelated; }
@@ -2540,3 +2546,185 @@ body.ch2 a:visited { color: #660099; }
 .radio__fuera { margin: 0; padding: 28px 12px; text-align: center; font: 12px "Courier New", monospace; color: var(--niebla); }
 @media (max-width: 520px) { .radio__frente { grid-template-columns: 1fr; } .radio__bocina { height: 72px; } }
 @media (prefers-reduced-motion: reduce) { .radio__chat-titulo { animation: none; } }
+
+/* ===========================================================
+   Menos letreros (2026-11-15): la portada enseña, no explica.
+   Lo que hay dentro de cada cosa se descubre con un clic.
+   =========================================================== */
+
+/* Inventario de "Favoritos de siempre": ranuras con ícono; el contenido
+   sale en la pantallita de abajo al elegir una (radios + CSS, sin JS). */
+.inv__slots { display: flex; justify-content: space-between; gap: 2px; }
+.inv__slot {
+  flex: none; width: 36px; height: 36px; padding: 1px; box-sizing: border-box;
+  display: block;
+  background: linear-gradient(to bottom, #3d3489 0 50%, #2a2463 50%);
+  border: 1px solid #000;
+  box-shadow: inset 1px 1px 0 var(--luz), inset -1px -1px 0 var(--sombra), 2px 2px 0 rgba(0, 0, 0, .6);
+}
+.inv__slot svg { display: block; width: 32px; height: 32px; }
+.inv__slot:hover { background: var(--seleccion); translate: 0 -1px; }
+#inv-juegos:checked ~ .inv__slots [for="inv-juegos"],
+#inv-anime:checked ~ .inv__slots [for="inv-anime"],
+#inv-pelis:checked ~ .inv__slots [for="inv-pelis"],
+#inv-discos:checked ~ .inv__slots [for="inv-discos"],
+#inv-bandas:checked ~ .inv__slots [for="inv-bandas"] {
+  background: var(--seleccion);
+  box-shadow: var(--bisel-dentro);
+  outline: 2px dotted var(--n64-amarillo); outline-offset: 1px;
+}
+#inv-juegos:focus-visible ~ .inv__slots [for="inv-juegos"],
+#inv-anime:focus-visible ~ .inv__slots [for="inv-anime"],
+#inv-pelis:focus-visible ~ .inv__slots [for="inv-pelis"],
+#inv-discos:focus-visible ~ .inv__slots [for="inv-discos"],
+#inv-bandas:focus-visible ~ .inv__slots [for="inv-bandas"] {
+  outline: 2px dotted var(--n64-amarillo); outline-offset: 1px;
+  animation: cursor 1s steps(1) infinite;
+}
+.inv__lcd {
+  margin-top: 10px; padding: 7px 8px; min-height: 92px; box-sizing: border-box;
+  background: var(--hondo);
+  box-shadow: var(--bisel-dentro);
+  font-size: 12px;
+}
+.inv__vacio {
+  margin: 28px 0 0; text-align: center;
+  font-family: var(--pixel); font-size: 12px; color: #7dff9a;
+  animation: parpadeo 1s steps(1) infinite;
+}
+.inv__vacio::before { content: "▴ "; }
+.inv__item { display: none; }
+.inv__item b { display: block; margin-bottom: 3px; font-family: var(--pixel); font-size: 12px; font-weight: 600; color: var(--n64-amarillo); }
+.inv__item ul { list-style: none; margin: 0; padding: 0; }
+.inv__item li { padding: 1px 0 1px 12px; text-indent: -12px; }
+.inv__item li::before { content: "▸ "; color: var(--aqua); }
+.inv input:checked ~ .inv__lcd .inv__vacio { display: none; }
+#inv-juegos:checked ~ .inv__lcd [data-inv="juegos"],
+#inv-anime:checked ~ .inv__lcd [data-inv="anime"],
+#inv-pelis:checked ~ .inv__lcd [data-inv="pelis"],
+#inv-discos:checked ~ .inv__lcd [data-inv="discos"],
+#inv-bandas:checked ~ .inv__lcd [data-inv="bandas"] { display: block; }
+
+/* Códigos de "Enlázame" plegados: primero se ve el botón, el código sale al abrir */
+.codigo { margin: 0 0 10px; }
+.codigo summary {
+  list-style: none; width: max-content; max-width: 100%;
+  font-family: var(--pixel); font-size: 11px; color: var(--aqua);
+}
+.codigo summary::-webkit-details-marker { display: none; }
+.codigo summary::before { content: "▸ "; }
+.codigo[open] summary::before { content: "▾ "; }
+.codigo summary:hover { color: #fff; }
+.codigo .code { margin: 4px 0 0; }
+.col-izq .mybutton { margin-bottom: 4px; }
+.col-izq .mybutton--jp { margin: 0 0 4px; }
+
+/* Bienvenida en la pantalla de arriba: una sola línea */
+.banner .hero__bio { width: max-content; max-width: 100%; }
+
+@media (prefers-reduced-motion: reduce) { .inv__vacio { animation: none; } }
+
+/* Galería de la portada: tira de fotos a todo lo ancho, debajo de las tres columnas */
+.galeria-tira { margin-top: 12px; }
+.gallery--tira { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.gallery--tira .shot__frame { padding: 4px 4px 5px; }
+@media (max-width: 760px) { .gallery--tira { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .gallery--tira { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Vitrina: objetos 3D sobre repisas; cada uno lleva a una sección */
+.vitrina {
+  list-style: none; margin: 0; padding: 4px 0 0;
+  display: grid; grid-template-columns: repeat(3, 56px); justify-content: space-between;
+  row-gap: 6px;
+  background:
+    linear-gradient(to bottom, transparent 0 58px, var(--luz-2) 58px 59px, #000 59px 61px, transparent 61px) 0 0 / 100% 62px,
+    var(--hondo);
+  box-shadow: var(--bisel-dentro);
+}
+.vitrina a { display: block; }
+.vitrina img { display: block; image-rendering: pixelated; }
+.vitrina a:hover, .vitrina a:focus-visible {
+  background: var(--seleccion);
+  outline: 2px dotted var(--n64-amarillo); outline-offset: -2px;
+}
+.vitrina a:hover img { translate: 0 -3px; }
+
+/* Muro de discos: portadas pixeladas en estuches chiquitos */
+.muro-discos {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, 36px); justify-content: space-between; row-gap: 8px;
+}
+.muro-discos a {
+  display: block; padding: 1px;
+  border: 1px solid #000;
+  box-shadow: inset 1px 1px 0 var(--luz), inset -1px -1px 0 var(--sombra), 2px 2px 0 rgba(0, 0, 0, .6);
+}
+.muro-discos img { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
+.muro-discos a:hover, .muro-discos a:focus-visible {
+  outline: 2px dotted var(--n64-amarillo); outline-offset: 1px;
+  translate: 0 -2px;
+}
+
+/* "Elige una ranura": el texto se queda, solo parpadea la flecha */
+.inv__vacio { animation: none; }
+.inv__vacio::before { animation: parpadeo 1s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) { .inv__vacio::before { animation: none; } }
+
+/* ===========================================================
+   Cabecera gráfica de las subpáginas (2026-11-15): una franja de
+   imagen pixelada con el título encima, en lugar de la ventana de
+   texto. Las franjas (440x56, vistas a 2x) salen de tools/cabeceras.py.
+   =========================================================== */
+.cabecera {
+  position: relative; overflow: hidden;
+  height: 112px; margin-bottom: 20px;
+  background: var(--hondo);
+  border: 1px solid #000;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, .55);
+}
+.cabecera__foto {
+  position: absolute; top: 0; left: 50%; translate: -50% 0;
+  width: 880px; height: 112px; max-width: none;
+  image-rendering: pixelated;
+}
+/* velo: líneas de pantalla + sombra del lado del título + bisel hundido */
+.cabecera::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, .16) 0 1px, transparent 1px 2px),
+    linear-gradient(to right, rgba(11, 9, 32, .9) 0, rgba(11, 9, 32, .6) 34%, rgba(11, 9, 32, 0) 68%);
+  box-shadow: var(--bisel-dentro);
+}
+.cabecera--der::after {
+  background:
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, .16) 0 1px, transparent 1px 2px),
+    linear-gradient(to left, rgba(11, 9, 32, .9) 0, rgba(11, 9, 32, .6) 34%, rgba(11, 9, 32, 0) 68%);
+}
+.cabecera__texto { position: absolute; z-index: 1; left: 16px; right: 16px; bottom: 12px; }
+.cabecera--der .cabecera__texto { text-align: right; }
+.cabecera__jp { margin: 0 0 3px; font-size: 11px; color: var(--n64-amarillo); text-shadow: 1px 1px 0 #000; }
+.cabecera__titulo {
+  margin: 0;
+  font: 600 34px/1 var(--pixel); color: #fff; letter-spacing: 0;
+  text-shadow: 2px 2px 0 #000, 4px 4px 0 var(--n64-azul);
+}
+.cabecera__lema { margin: 7px 0 0; font-size: 12px; color: var(--hielo); text-shadow: 1px 1px 0 #000; }
+
+/* Anime: la cabecera es la estática de la tele */
+.cabecera--estatica {
+  background: var(--hondo) url("img/3ds/anime.gif") 0 0 / 400px 240px repeat;
+  image-rendering: pixelated;
+}
+.cabecera--estatica::after {
+  background:
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, .16) 0 1px, transparent 1px 2px),
+    linear-gradient(to right, rgba(11, 9, 32, .94) 0, rgba(11, 9, 32, .78) 40%, rgba(11, 9, 32, .45) 100%);
+}
+
+@media (max-width: 560px) {
+  .cabecera__titulo { font-size: 24px; }
+  .cabecera__texto { left: 10px; right: 10px; bottom: 9px; }
+}
+
+/* Sobre mí (2026-11-15): "Hola" quedó corta, ya no ocupa dos filas */
+.about__cols > .window:first-child { grid-row: auto; }

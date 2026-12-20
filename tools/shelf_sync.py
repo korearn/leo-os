@@ -309,7 +309,7 @@ def html_pila(datos: dict) -> str:
     I = "          "
     lista = sorted(datos["Por jugar"], key=lambda j: j["titulo"].lower())
     out = [f'{I}<p class="pila__count"><b>{len(lista)}</b> juegos esperando turno.</p>']
-    out.append(f'{I}<p class="window__note">Todos ya están en mi biblioteca. ¿Cuál empiezo? Vota en el libro de visitas y el más pedido pasa a la consola.</p>')
+    out.append(f'{I}<p class="window__note">¿Cuál empiezo? El más pedido pasa a la consola.</p>')
     out.append(f'{I}<a class="bigbtn pila__cta" href="libro.html">✎ Dime cuál empiezo</a>')
     out.append(f'{I}<details class="gamelist">')
     out.append(f'{I}  <summary>Ver la pila <span class="gamelist__count">{len(lista)}</span></summary>')

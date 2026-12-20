@@ -1,6 +1,6 @@
 {
   "_ayuda": "Formatos de la columna 'Voy en' de Now.md. Se prueban en orden y gana el primero que coincide (sin importar mayúsculas ni espacios). {1}, {2}... son los números capturados; lo que va entre [corchetes] desaparece si su número está vacío (p. ej. sin total). 'codigo' es lo que se ve en la web; 'texto' es la versión legible (al pasar el cursor y para lectores de pantalla). 'barra': [avance, total] → barra de progreso solo si hay total. Los medios viven en tools/medios.json. 'estado': 'abierto' = sin medida de avance (juegos sin final claro); una celda vacía cuenta igual que PLAY.",
-  "vault_now": "D:/LeOS/Vault/Brain/Leo_OS/Knowledge/Lore/Now.md",
+  "vault_now": "D:/LeOS/Vault/Brain/LeOS/Knowledge/Lore/Now.md",
   "index": "../index.html",
   "estado": "now_state.json",
   "formatos": [

@@ -39,13 +39,15 @@
     </header>
 
     <!-- Intro -->
-    <section class="window intro" aria-labelledby="v-title">
-      <h1 class="window__title" id="v-title">Videojuegos</h1>
-      <div class="window__body">
-        <p>Los videojuegos son arte interactivo: interactuar con diferentes mundos, historias y 
-          apreciar sus estéticas.</p>
+    <!-- Cabecera gráfica: franja pixelada (tools/cabeceras.py) con el título encima, en vez de una ventana de texto -->
+    <header class="cabecera">
+      <img class="cabecera__foto" src="img/cabeceras/juegos.png" alt="" width="440" height="56">
+      <div class="cabecera__texto">
+        <p class="cabecera__jp jp" lang="ja">ゲーム</p>
+        <h1 class="cabecera__titulo" id="v-title">Videojuegos</h1>
+        <p class="cabecera__lema">Arte interactivo: mundos, historias y estéticas.</p>
       </div>
-    </section>
+    </header>
 
     <main class="layout">
       <div class="col-main">
@@ -54,7 +56,6 @@
         <section class="window" aria-labelledby="ins-title">
           <h2 class="window__title" id="ins-title">Inserta un cartucho</h2>
           <div class="window__body">
-            <p class="window__note">Lo que le recomendaría a alguien que llega a mi sitio. Elige uno y mételo a la consola.</p>
             <!-- shelf:insert:start -->
             <div class="insert">
               <input class="sr-only" type="radio" name="modo" id="modo-todos" checked>
@@ -226,7 +227,7 @@
         <section class="window" aria-labelledby="poke-title">
           <h2 class="window__title" id="poke-title">Pokémon</h2>
           <div class="window__body">
-            <h3 class="sub">Mi equipo definitivo</h3>
+            <h3 class="sub">Equipo definitivo</h3>
             <p class="window__note">Uno por región, armado para la sexta generación.</p>
             <ol class="party">
               <li class="party__mon">
@@ -284,11 +285,17 @@
             <!-- shelf:jugando:start -->
             <dl class="favs">
               <dt>Jugando</dt>
-              <dd>Star Wars Galactic Racer</dd>
+              <dd>The Legend of Zelda: Ocarina of Time (Switch 2) <small>· Remake de Switch 2</small></dd>
+              <dt>Jugando</dt>
+              <dd>League of Legends</dd>
+              <dt>Jugando</dt>
+              <dd>Pokémon SoulSilver <small>· En la New 3DS</small></dd>
               <dt>Jugando</dt>
               <dd>Deadlock</dd>
               <dt>Queue</dt>
               <dd>Cyberpunk 2077</dd>
+              <dt>Queue</dt>
+              <dd>Star Wars Galactic Racer</dd>
             </dl>
             <!-- shelf:jugando:end -->
           </div>
@@ -307,7 +314,7 @@
         </section>
 
         <section class="window" aria-labelledby="rig-title">
-          <h2 class="window__title" id="rig-title">Mi equipo</h2>
+          <h2 class="window__title" id="rig-title">Hardware</h2>
           <div class="window__body">
             <dl class="specs">
               <dt>CPU</dt><dd>Ryzen 7 5800X</dd>
@@ -334,14 +341,13 @@
     <section class="window allgames" id="todos" aria-labelledby="all-title">
       <h2 class="window__title" id="all-title">La caja de cartuchos</h2>
       <div class="window__body">
-        <p class="window__note">Todo lo que he jugado, guardado en la caja. Si no sabes por dónde empezar, saca uno al azar.</p>
         <div class="random" hidden>
           <button class="bigbtn random__btn" type="button">Saca uno al azar</button>
           <p class="random__out" aria-live="polite">La caja está cerrada...</p>
         </div>
         <details class="gamelist">
           <summary>El estante completo <span class="gamelist__count">⭐</span></summary>
-          <p class="window__note">Mis favoritos de siempre, por consola y en orden de salida.</p>
+          <p class="window__note">Favoritos de siempre, por consola y en orden de salida.</p>
           <div class="shelf">
             <!-- shelf:estante:start -->
               <section class="shelf__row" style="--accent:#7b5cff" aria-labelledby="sh-super-nintendo">
@@ -463,7 +469,7 @@
           </div>
         </details>
           <!-- shelf:listas:start -->
-          <p class="window__note">He jugado 171 juegos. Los de la ⭐ están en el estante completo.</p>
+          <p class="window__note">He jugado 172 juegos. Los de la ⭐ están en el estante completo.</p>
           <details class="gamelist">
             <summary>Clásicos <span class="gamelist__count">70</span></summary>
             <h3 class="gamelist__console">NES <small>1</small></h3>
@@ -551,7 +557,7 @@
               <li><span class="gl__year">2006</span> <span class="gl__name">New Super Mario Bros.</span></li>
               <li><span class="gl__year">2008</span> <span class="gl__name">Chrono Trigger</span></li>
               <li><span class="gl__year">2008</span> <span class="gl__name">Pokémon Platinum</span></li>
-              <li><span class="gl__year">2009</span> <span class="gl__name">Pokémon SoulSilver</span></li>
+              <li><span class="gl__year">2009</span> <span class="gl__name">Pokémon SoulSilver</span> <span class="gl__state gl__state--jugando">Jugando</span></li>
               <li><span class="gl__year">2010</span> <span class="gl__name">LEGO Harry Potter: Years 1-4</span></li>
               <li><span class="gl__year">2010</span> <span class="gl__name">Pokémon Black</span></li>
               <li><span class="gl__year">2010</span> <span class="gl__name">Pokémon White</span></li>
@@ -562,13 +568,13 @@
             </ul>
           </details>
           <details class="gamelist">
-            <summary>Modernos <span class="gamelist__count">101</span></summary>
+            <summary>Modernos <span class="gamelist__count">102</span></summary>
             <ul class="gamelist__items">
               <li><span class="gl__year">1999</span> <span class="gl__name">Star Wars Episode I Racer</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2001</span> <span class="gl__name">Final Fantasy X | X-2 HD Remaster</span> <span class="gl__fav" title="En el estante">⭐</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2008</span> <span class="gl__name">Burnout Paradise</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2009</span> <span class="gl__name">Batman: Arkham Asylum</span> <span class="gl__plat">PC</span></li>
-              <li><span class="gl__year">2009</span> <span class="gl__name">League of Legends</span> <span class="gl__plat">PC</span></li>
+              <li><span class="gl__year">2009</span> <span class="gl__name">League of Legends</span> <span class="gl__plat">PC</span> <span class="gl__state gl__state--jugando">Jugando</span></li>
               <li><span class="gl__year">2009</span> <span class="gl__name">Persona 3 Portable</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2010</span> <span class="gl__name">Alan Wake</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2010</span> <span class="gl__name">Fallout: New Vegas</span> <span class="gl__plat">PC</span></li>
@@ -663,7 +669,8 @@
               <li><span class="gl__year">2025</span> <span class="gl__name">Metal Gear Solid Delta</span> <span class="gl__plat">PC</span></li>
               <li><span class="gl__year">2025</span> <span class="gl__name">Pokémon Legends: Z-A</span> <span class="gl__plat">Switch</span> <span class="gl__state gl__state--pausa">En pausa</span></li>
               <li><span class="gl__year">2025</span> <span class="gl__name">Shape of Dreams</span> <span class="gl__plat">PC</span></li>
-              <li><span class="gl__year">2026</span> <span class="gl__name">Star Wars Galactic Racer</span> <span class="gl__plat">PC</span> <span class="gl__state gl__state--jugando">Jugando</span></li>
+              <li><span class="gl__year">2026</span> <span class="gl__name">The Legend of Zelda: Ocarina of Time (Switch 2)</span> <span class="gl__plat">Switch 2</span> <span class="gl__state gl__state--jugando">Jugando</span></li>
+              <li><span class="gl__year">2026</span> <span class="gl__name">Star Wars Galactic Racer</span> <span class="gl__plat">PC</span> <span class="gl__state gl__state--pausa">En pausa</span></li>
               <li><span class="gl__year">—</span> <span class="gl__name">Deadlock</span> <span class="gl__plat">PC</span> <span class="gl__state gl__state--jugando">Jugando</span></li>
             </ul>
           </details>
@@ -676,7 +683,7 @@
       <div class="window__body">
           <!-- shelf:pila:start -->
           <p class="pila__count"><b>87</b> juegos esperando turno.</p>
-          <p class="window__note">Todos ya están en mi biblioteca. ¿Cuál empiezo? Vota en el libro de visitas y el más pedido pasa a la consola.</p>
+          <p class="window__note">¿Cuál empiezo? El más pedido pasa a la consola.</p>
           <a class="bigbtn pila__cta" href="libro.html">✎ Dime cuál empiezo</a>
           <details class="gamelist">
             <summary>Ver la pila <span class="gamelist__count">87</span></summary>
